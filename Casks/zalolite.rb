@@ -1,13 +1,13 @@
 cask "zalolite" do
-  version "0.0.24"
+  version "0.0.25"
 
   on_ventura :or_older do
-    sha256 "1839a39dbf2bfa34ec8b23597b4bd60d54a052dbe132aded04490b4c229ea962"
+    sha256 "89c9a85c5939a68f29aed037570401690023ab05f02fada199ea8a0826b5a393"
 
     url "https://github.com/lebad280324/zalolite/releases/download/v#{version}/Zalolite-#{version}-macos13-universal.dmg"
   end
   on_sonoma :or_newer do
-    sha256 "da6b6133a241e5962c67bddbff9083c34b99867f757cdd6e84d22ed380e50920"
+    sha256 "b268d61b1384dbcda5bc2631e3fbf85b5aa2a38989bcce152ea4dc459edf3b81"
 
     url "https://github.com/lebad280324/zalolite/releases/download/v#{version}/Zalolite-#{version}-macos-universal.dmg"
   end
